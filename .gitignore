@@ -1,0 +1,41 @@
+# 同步脚本从 Chrome 源项目复制到根目录的文件
+/manifest.json
+/background.js
+/shared.js
+/sample-db.js
+/content.js
+/content.css
+/options.html
+/options.css
+/options.js
+/popup.html
+/popup.css
+/popup.js
+/icons/
+
+# 转换暂存与扩展资源。保留宿主 App 自己的 Resources 和 Xcode 工程。
+/safari-build/
+/safari-project/BiliFilter/BiliFilter Extension/Resources/
+
+# 本地移植笔记、编辑器和缓存
+/IPAD_SAFARI_PORT_PLAN.md
+.idea/
+.DS_Store
+__pycache__/
+node_modules/
+.env
+.env.local
+
+# Xcode 构建输出、用户状态与本机签名材料
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive/
+*.ipa
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.pem
+*.key
